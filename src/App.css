@@ -1,0 +1,154 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, 'Hiragino Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7f9f9;
+  color: #0f1419;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+}
+
+.auth {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.auth h1 {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+.auth form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input,
+textarea {
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cfd9de;
+  background: #fff;
+  color: inherit;
+  resize: vertical;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #1d9bf0;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.link {
+  background: none;
+  color: #1d9bf0;
+  padding: 8px 0;
+  font-weight: 400;
+}
+
+.message {
+  color: #b00020;
+  font-size: 14px;
+}
+
+.timeline header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.timeline header button {
+  background: #eff3f4;
+  color: #0f1419;
+}
+
+.composer {
+  background: #fff;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.composer textarea {
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.composer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.count {
+  color: #536471;
+  font-size: 13px;
+}
+
+.posts {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.posts li {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+}
+
+.posts li.empty {
+  text-align: center;
+  color: #536471;
+}
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #536471;
+  margin-bottom: 4px;
+}
+
+.post-meta strong {
+  color: #0f1419;
+}
+
+.posts p {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

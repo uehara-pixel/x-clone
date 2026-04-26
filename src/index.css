@@ -1,0 +1,13 @@
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Hiragino Sans', sans-serif;
+  background: #f7f9f9;
+  color: #0f1419;
+  -webkit-font-smoothing: antialiased;
+}
